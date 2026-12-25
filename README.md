@@ -1,22 +1,16 @@
-🔋 EV Battery Monitoring System
-A Wokwi simulation demonstrating an Arduino based approach to monitoring electric vehicle battery data. Explore the system’s simulated readings and see how embedded technology can make battery status easier to observe.
+🔋 EV Battery Monitoring System 🚗
+This project simulates an Arduino based system for monitoring an electric vehicle battery. Built in Wokwi, it provides a virtual way to explore battery monitoring and view the project output without physical hardware.
 ⚡ Live Simulation
-▶️ Launch the EV Battery Monitoring System
+👉 Launch the EV Battery Monitoring Simulation on Wokwi
 
-Open the simulation and click Play to see it in action.
-✨ Project Highlights
-- 🔋 Simulates an EV battery monitoring setup
-- 📟 Presents battery related information through the virtual circuit
-- 🤖 Uses Arduino for embedded monitoring logic
-- 🌐 Runs in Wokwi—no physical hardware required
-🛠️ Project Files
-- sketch.ino — Arduino program for the simulation
-- diagram.json — Virtual circuit layout and connections
-🚀 Run the Simulation
-1. Open the Wokwi project.
-2. Click Play.
-3. Observe the simulated battery readings and system behavior.
-🧰 Technologies
-Arduino · Wokwi · Embedded Systems · EV Battery Monitoring
-📌 Project Scope
-This project is an educational simulation. It is not a certified battery management system and should not be used to monitor or control a real EV battery.
+Click the green Play button in the simulation window to start the project and view its output.
+🛠️ Project Components
+- sketch.ino: Arduino code for the battery monitoring logic.
+- diagram.json: Virtual circuit layout and component connections.
+- Wokwi: Browser based environment for running the simulation.
+📖 How to Run
+1. Open the Wokwi simulation.
+2. Click Play to start the simulation.
+3. Observe the project output in the simulation window.
+⚠️ Note
+This project is intended for learning and simulation. It is not a certified battery management system and should not be used to monitor or control a real EV battery.
