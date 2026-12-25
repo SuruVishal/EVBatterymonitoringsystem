@@ -1,16 +1,53 @@
-🔋 EV Battery Monitoring System 🚗
-This project simulates an Arduino based system for monitoring an electric vehicle battery. Built in Wokwi, it provides a virtual way to explore battery monitoring and view the project output without physical hardware.
-⚡ Live Simulation
-👉 Launch the EV Battery Monitoring Simulation on Wokwi
+EV Battery Monitoring System
+An EV battery monitoring project built with Arduino and simulated using Wokwi. The project demonstrates an embedded system for observing battery related data and exploring the fundamentals of electric vehicle battery monitoring.
+🚀 Live Simulation
+Run the project on Wokwi: EV Battery Monitoring System
+📌 Project Overview
+The EV Battery Monitoring System demonstrates how an Arduino based embedded system can be used to monitor battery information in a virtual environment.
 
-Click the green Play button in the simulation window to start the project and view its output.
-🛠️ Project Components
-- sketch.ino: Arduino code for the battery monitoring logic.
-- diagram.json: Virtual circuit layout and component connections.
-- Wokwi: Browser based environment for running the simulation.
-📖 How to Run
-1. Open the Wokwi simulation.
-2. Click Play to start the simulation.
-3. Observe the project output in the simulation window.
-⚠️ Note
-This project is intended for learning and simulation. It is not a certified battery management system and should not be used to monitor or control a real EV battery.
+The project provides a practical introduction to battery monitoring concepts and embedded system development using a browser based simulation.
+🎯 Objectives
+- Explore the fundamentals of EV battery monitoring.
+- Demonstrate an Arduino based monitoring system.
+- Observe project output in a virtual environment.
+- Learn embedded system development and simulation.
+- Run and review the project without physical hardware.
+🛠️ Technologies Used
+- Microcontroller: Arduino
+- Programming Language: Embedded C/C++
+- Simulation: Wokwi
+⚙️ Key Features
+- Arduino based battery monitoring simulation.
+- Virtual hardware testing using Wokwi.
+- Browser based access with no physical components required.
+- Demonstration of embedded system concepts.
+🔄 Working Principle
+1. Initialize the Arduino and project components.
+2. Start the simulation in Wokwi.
+3. Run the battery monitoring logic.
+4. Observe the project output in the simulation window.
+▶️ How to Run
+1. Open the Wokwi Live Simulation.
+2. Click the Start Simulation button.
+3. Observe the project output and behavior.
+🧠 Concepts Demonstrated
+- Embedded C/C++ programming
+- Arduino development
+- EV battery monitoring concepts
+- Virtual circuit simulation
+- Embedded system prototyping
+🔮 Future Enhancements
+- Add voltage and current measurement.
+- Display battery readings on an LCD or dashboard.
+- Include temperature monitoring and alerts.
+- Add state of charge estimation.
+- Integrate wireless telemetry for remote monitoring.
+📚 References
+- Wokwi Simulator
+- Arduino Documentation
+👨‍💻 Author
+Suru Vishal
+
+Electronics and Communication Engineering (ECE)
+
+Project Simulation: https://wokwi.com/projects/473299737898998785
